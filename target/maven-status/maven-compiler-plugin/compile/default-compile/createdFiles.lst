@@ -1,0 +1,6 @@
+com\speedtest\utils\DriverFactory.class
+com\speedtest\utils\ScreenshotUtil.class
+com\speedtest\pages\SpeedTestPage$SpeedTestResult.class
+com\speedtest\pages\SpeedTestPage.class
+com\speedtest\utils\ConfigReader.class
+com\speedtest\base\BaseTest.class

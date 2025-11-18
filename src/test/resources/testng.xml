@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Speed Test Suite" verbose="1" parallel="false">
+
+    <!-- Suite-level parameters -->
+    <parameter name="browser" value="chrome"/>
+    <parameter name="headless" value="false"/>
+
+    <!-- Test: All Speed Tests -->
+    <test name="All Speed Tests" preserve-order="true">
+        <classes>
+            <class name="com.speedtest.tests.SpeedTestRunner">
+                <methods>
+                    <include name="testBasicSpeedTest"/>
+                    <include name="testCompleteSpeedTest"/>
+                    <include name="testMinimumSpeedThreshold"/>
+                    <include name="testQuickSpeedCheck"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Test: Basic Speed Test Only -->
+    <test name="Basic Speed Test" enabled="false">
+        <classes>
+            <class name="com.speedtest.tests.SpeedTestRunner">
+                <methods>
+                    <include name="testBasicSpeedTest"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Test: Quick Monitoring -->
+    <test name="Quick Speed Check" enabled="false">
+        <classes>
+            <class name="com.speedtest.tests.SpeedTestRunner">
+                <methods>
+                    <include name="testQuickSpeedCheck"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+    <!-- Test: Threshold Verification -->
+    <test name="Speed Threshold Test" enabled="false">
+        <classes>
+            <class name="com.speedtest.tests.SpeedTestRunner">
+                <methods>
+                    <include name="testMinimumSpeedThreshold"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+
+</suite>
