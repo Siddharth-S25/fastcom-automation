@@ -40,7 +40,8 @@ pipeline {
                 echo '📊 Analyzing speed test results...'
                 script {
                     // Parse test results and check if speed is below threshold
-                    def testResults = readFile('test-output/testng-results.xml')
+                    def testResults = readFile('target/surefire-reports/testng-results.xml')
+                //    def testResults = readFile('test-output/testng-results.xml')
                     if (testResults.contains('FAILED')) {
                         currentBuild.result = 'UNSTABLE'
                         echo '⚠️ Speed is below threshold!'
