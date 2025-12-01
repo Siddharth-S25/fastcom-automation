@@ -256,37 +256,13 @@ Contributions welcome! Please:
 
 MIT License - feel free to use for learning and projects
 
-## 👤 Author
-
-**Your Name**
-- GitHub: [@yourusername](https://github.com/yourusername)
-- LinkedIn: [Your Profile](https://linkedin.com/in/yourprofile)
-
 ## 🙏 Acknowledgments
 
 - Fast.com for the speed test service
 - Selenium community
 - TestNG framework
 
-## 📞 Support
-
-For questions or issues:
-- Open an issue on GitHub
-- Email: your-email@example.com
-
 ---
 
 **⭐ If you find this helpful, please star the repository!**
 
----
-
-## 💡 Interview Talking Points
-
-**"Tell me about this project"**
-> "I automated internet speed testing using Selenium and Fast.com. The framework uses Page Object Model for maintainability and TestNG for test execution. I integrated it with Jenkins for continuous monitoring, with tests running every hour. If speed drops below a configurable threshold, the system captures a screenshot and marks the build as unstable. This demonstrates my ability to automate monitoring tasks and implement CI/CD pipelines for non-traditional testing scenarios."
-
-**"Why automate speed tests?"**
-> "Speed testing automation serves multiple purposes: ISP SLA validation, network performance monitoring, and debugging connectivity issues. By running tests hourly through Jenkins, we create a historical dataset that helps identify patterns, peak congestion times, and service degradation. It's also a practical example of using test automation for infrastructure monitoring."
-
-**"What challenges did you face?"**
-> "The main challenge was handling the asynchronous nature of speed tests - waiting for results without fixed timeouts. I solved this by monitoring the DOM for class changes that indicate test completion. Also, Fast.com uses dynamic content loading, so I implemented explicit waits and retry mechanisms for robust test execution."
