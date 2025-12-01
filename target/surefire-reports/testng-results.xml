@@ -2,12 +2,12 @@
 <testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-18T12:08:19 IST" name="Speed Test Suite" finished-at="2025-11-18T12:09:01 IST" duration-ms="42581">
+  <suite started-at="2025-12-01T10:48:02 IST" name="Speed Test Suite" finished-at="2025-12-01T10:49:10 IST" duration-ms="67330">
     <groups>
     </groups>
-    <test started-at="2025-11-18T12:08:19 IST" name="All Speed Tests" finished-at="2025-11-18T12:09:01 IST" duration-ms="42581">
+    <test started-at="2025-12-01T10:48:02 IST" name="All Speed Tests" finished-at="2025-12-01T10:49:10 IST" duration-ms="67330">
       <class name="com.speedtest.tests.SpeedTestRunner">
-        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:19 IST" name="setUp" finished-at="2025-11-18T12:08:26 IST" duration-ms="7050" status="PASS">
+        <test-method is-config="true" signature="setUp(java.lang.String)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:02 IST" name="setUp" finished-at="2025-12-01T10:48:12 IST" duration-ms="9325" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -18,11 +18,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- setUp -->
-        <test-method signature="testBasicSpeedTest()[pri:1, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:26 IST" name="testBasicSpeedTest" description="Run basic internet speed test" finished-at="2025-11-18T12:08:40 IST" duration-ms="13594" status="PASS">
+        <test-method signature="testBasicSpeedTest()[pri:1, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:12 IST" name="testBasicSpeedTest" description="Run basic internet speed test" finished-at="2025-12-01T10:48:28 IST" duration-ms="15920" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testBasicSpeedTest -->
-        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:40 IST" name="captureScreenshotOnFailure" finished-at="2025-11-18T12:08:40 IST" duration-ms="8" status="PASS">
+        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:28 IST" name="captureScreenshotOnFailure" finished-at="2025-12-01T10:48:28 IST" duration-ms="6" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -33,11 +33,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- captureScreenshotOnFailure -->
-        <test-method signature="testMinimumSpeedThreshold()[pri:3, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:40 IST" name="testMinimumSpeedThreshold" description="Verify speed meets minimum threshold" finished-at="2025-11-18T12:08:50 IST" duration-ms="10439" status="PASS">
+        <test-method signature="testMinimumSpeedThreshold()[pri:3, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:28 IST" name="testMinimumSpeedThreshold" description="Verify speed meets minimum threshold" finished-at="2025-12-01T10:48:52 IST" duration-ms="23802" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testMinimumSpeedThreshold -->
-        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:50 IST" name="captureScreenshotOnFailure" finished-at="2025-11-18T12:08:50 IST" duration-ms="1" status="PASS">
+        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:52 IST" name="captureScreenshotOnFailure" finished-at="2025-12-01T10:48:52 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -48,11 +48,11 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- captureScreenshotOnFailure -->
-        <test-method signature="testQuickSpeedCheck()[pri:4, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:08:50 IST" name="testQuickSpeedCheck" description="Quick speed check for monitoring" finished-at="2025-11-18T12:09:00 IST" duration-ms="10407" status="PASS">
+        <test-method signature="testQuickSpeedCheck()[pri:4, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:48:52 IST" name="testQuickSpeedCheck" description="Quick speed check for monitoring" finished-at="2025-12-01T10:49:09 IST" duration-ms="17198" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- testQuickSpeedCheck -->
-        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:09:00 IST" name="captureScreenshotOnFailure" finished-at="2025-11-18T12:09:00 IST" duration-ms="2" status="PASS">
+        <test-method is-config="true" signature="captureScreenshotOnFailure(org.testng.ITestResult)[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:49:09 IST" name="captureScreenshotOnFailure" finished-at="2025-12-01T10:49:09 IST" duration-ms="1" status="PASS">
           <params>
             <param index="0">
               <value>
@@ -63,7 +63,7 @@
           <reporter-output>
           </reporter-output>
         </test-method> <!-- captureScreenshotOnFailure -->
-        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-11-18T12:09:00 IST" name="tearDown" finished-at="2025-11-18T12:09:01 IST" duration-ms="967" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:com.speedtest.tests.SpeedTestRunner@2a3b5b47]" started-at="2025-12-01T10:49:09 IST" name="tearDown" finished-at="2025-12-01T10:49:10 IST" duration-ms="915" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- tearDown -->
