@@ -1,0 +1,68 @@
+# ========================
+# Maven / Java
+# ========================
+target/
+*.class
+*.log
+
+# ========================
+# Test Reports
+# ========================
+test-output/
+surefire-reports/
+failsafe-reports/
+cucumber-reports/
+allure-results/
+allure-report/
+screenshots/
+
+# ========================
+# IDE - IntelliJ IDEA
+# ========================
+.idea/
+*.iml
+*.iws
+*.ipr
+out/
+
+# ========================
+# IDE - Eclipse
+# ========================
+.classpath
+.project
+.settings/
+bin/
+
+# ========================
+# VS Code
+# ========================
+.vscode/
+
+# ========================
+# OS Files
+# ========================
+.DS_Store
+Thumbs.db
+
+# ========================
+# WebDriver binaries
+# ========================
+chromedriver
+geckodriver
+msedgedriver
+*.exe
+
+# ========================
+# Secrets / Config
+# ========================
+src/main/resources/config.properties
+
+# ========================
+# Temporary files
+# ========================
+*.tmp
+*.bak
+*.swp
+*~
+# AI / Tooling
+.ai-code-tracking.json
